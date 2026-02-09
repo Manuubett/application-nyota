@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Nyota Fund Guide App</title>
+
+<style>
+:root {
+  --green: #0b7a43;
+  --bg: #f6f7f9;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: #333;
+}
+
+/* Watermark */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" opacity="0.03"><text x="50" y="180" font-family="Arial" font-size="60" fill="%230b7a43" transform="rotate(-15 100 100)">Nyota</text></svg>');
+  background-repeat: repeat;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* HERO */
+header {
+  background: linear-gradient(135deg, #0b7a43, #129a5e);
+  color: #fff;
+  padding: 28px 18px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 14px;
+  opacity: 0.95;
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+  display: inline-block;
+  margin-top: 18px;
+  background: #fff;
+  color: var(--green);
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.download-btn:active {
+  transform: scale(0.97);
+}
+
+/* CONTENT */
+.container {
+  padding: 18px;
+}
+
+.section {
+  background: #fff;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.section h2 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  color: var(--green);
+}
+
+.section p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* FEATURES */
+.features {
+  margin-top: 10px;
+  padding-left: 18px;
+}
+
+.features li {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  padding: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Nyota Fund Guide App</h1>
+  <p>Your simple guide to understanding Nyota Fund opportunities</p>
+
+  <!-- APK DOWNLOAD -->
+  <a href="NyotaFundGuide.apk" class="download-btn" download>
+    ⬇ Download App (APK)
+  </a>
+</header>
+
+<div class="container">
+
+  <div class="section">
+    <h2>About This App</h2>
+    <p>
+      Nyota Fund Guide is an independent mobile application created to help
+      users understand Nyota Fund programs, eligibility requirements, and
+      business support information in a simple and easy-to-read format.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>What You’ll Find Inside</h2>
+    <ul class="features">
+      <li>Clear explanations of Nyota Fund eligibility</li>
+      <li>Step-by-step application guidance</li>
+      <li>Small business ideas and planning tips</li>
+      <li>Simple tools to help you prepare before applying</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Who This App Is For</h2>
+    <p>
+      This app is designed for Kenyan youth, entrepreneurs, and small business
+      owners who want easy access to information before applying for funding
+      or starting a business.
+    </p>
+  </div>
+
+  <div class="section">
+    <h2>Important Notice</h2>
+    <p>
+      This application is not affiliated with, endorsed by, or officially
+      connected to the Government of Kenya or the Nyota Fund. It is provided
+      for informational purposes only.
+    </p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Nyota Fund Guide • Informational App Only
+</footer>
+
+</body>
+  </html>
